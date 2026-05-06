@@ -13,7 +13,7 @@ Senior Software Engineer building exceptional products that drive business growt
 - 🌱 First engineering hire at **[Nori]([https://nori.com](https://en.wikipedia.org/wiki/Nori_(company)))**, scaling a climate tech marketplace from concept to millions in carbon credit transactions
 - 🏆 Two-time **[SCOPY award](https://youtu.be/qnccPRW9AGk)** recipient for innovative health communication campaigns
 - 🔬 Crowdfunded $10,000+ for **[microbiome research](https://experiment.com/projects/impact-of-soylent-consumption-on-human-microbiome-composition)**, merging science communication with funding innovation
-- 🎬 Directed and developed **[student safety campaigns](https://www.youtube.com/watch?v=oXc7SGK6mOw&t=108s)** reaching thousands of students
+- 🎬 Directed **[student safety campaigns](https://www.youtube.com/watch?v=oXc7SGK6mOw&t=108s)** reaching thousands of students
 
 ## 🎓 Education
 
