@@ -2,7 +2,7 @@
 
 Senior Software Engineer building exceptional products that drive business growth and delight customers. Based in Seattle, WA.
 
-## 🚀 Currently
+## 👩🏻‍💻 Currently
 
 - ⛰️ Building the world's most intelligent AI for mineral and resovoir exploration at **[Terra AI](https://www.terraai.com/)**
 
