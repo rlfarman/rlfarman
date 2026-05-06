@@ -4,7 +4,7 @@ Senior Software Engineer building exceptional products that drive business growt
 
 ## 👩🏻‍💻 Currently
 
-- ⛰️ Building the world's most intelligent AI for mineral and resovoir exploration at **[Terra AI](https://www.terraai.com/)**
+- ⛰️ Building the world's most intelligent AI for mineral and reservoir exploration at **[Terra AI](https://www.terraai.com/)**
 
 ## 💼 Experience Highlights
 
